@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.palmscan.app-merged_res-44:/layout_activity_results.xml.flat",
+        "source": "com.palmscan.app-main-46:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.palmscan.app-merged_res-44:/layout_activity_main.xml.flat",
+        "source": "com.palmscan.app-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.palmscan.app-merged_res-44:/layout_activity_palm_capture.xml.flat",
+        "source": "com.palmscan.app-main-46:/layout/activity_palm_capture.xml"
+    },
+    {
+        "merged": "com.palmscan.app-merged_res-44:/layout_activity_finger_capture.xml.flat",
+        "source": "com.palmscan.app-main-46:/layout/activity_finger_capture.xml"
+    },
+    {
+        "merged": "com.palmscan.app-merged_res-44:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.palmscan.app-main-46:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

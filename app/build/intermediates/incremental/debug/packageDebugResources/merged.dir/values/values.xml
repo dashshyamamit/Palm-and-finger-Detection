@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00D4FF</color>
+    <color name="accent_error">#FF4444</color>
+    <color name="accent_green">#00FF88</color>
+    <color name="accent_warn">#FFB800</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="on_surface_dim">#AAAACC</color>
+    <color name="overlay_guide">#660099FF</color>
+    <color name="overlay_ok">#6600FF88</color>
+    <color name="overlay_warn">#66FFB800</color>
+    <color name="primary">#1A1A2E</color>
+    <color name="primary_dark">#16213E</color>
+    <color name="surface">#0F3460</color>
+    <string name="app_name">PalmScan</string>
+    <string name="blur_score">Blur Score</string>
+    <string name="blur_warning_msg">Please hold the camera steady and retake the image.</string>
+    <string name="blur_warning_title">Image Too Blurry</string>
+    <string name="brightness">Brightness</string>
+    <string name="capture">Capture</string>
+    <string name="device_id">Device ID</string>
+    <string name="done">Done</string>
+    <string name="dorsal_error">Dorsal side detected — please show your palm.</string>
+    <string name="finger_no_match">Finger does not match. Please try again.</string>
+    <string name="fingers_complete">All 5 fingers captured!</string>
+    <string name="focus">Focus</string>
+    <string name="light_type">Light</string>
+    <string name="next_finger">Next Finger</string>
+    <string name="palm_scan_complete">Palm scan complete — now scanning fingers</string>
+    <string name="permission_required">Camera permission is required to use PalmScan.</string>
+    <string name="results_title">Scan Results</string>
+    <string name="retake">Retake</string>
+    <string name="scan_instructions">Place your hand flat in front of the camera</string>
+    <string name="start_scan">Start Palm Scan</string>
+    <string name="wrong_hand_error">Incorrect hand — please use your %s hand.</string>
+    <style name="Theme.PalmScanApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/primary_dark</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/primary</item>
+        <item name="android:textColorPrimary">@color/on_surface</item>
+    </style>
+</resources>

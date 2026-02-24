@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PalmScan</string>
+    <string name="start_scan">Start Palm Scan</string>
+    <string name="scan_instructions">Place your hand flat in front of the camera</string>
+    <string name="capture">Capture</string>
+    <string name="retake">Retake</string>
+    <string name="next_finger">Next Finger</string>
+    <string name="done">Done</string>
+    <string name="blur_warning_title">Image Too Blurry</string>
+    <string name="blur_warning_msg">Please hold the camera steady and retake the image.</string>
+    <string name="dorsal_error">Dorsal side detected — please show your palm.</string>
+    <string name="wrong_hand_error">Incorrect hand — please use your %s hand.</string>
+    <string name="finger_no_match">Finger does not match. Please try again.</string>
+    <string name="permission_required">Camera permission is required to use PalmScan.</string>
+    <string name="results_title">Scan Results</string>
+    <string name="brightness">Brightness</string>
+    <string name="blur_score">Blur Score</string>
+    <string name="focus">Focus</string>
+    <string name="light_type">Light</string>
+    <string name="device_id">Device ID</string>
+    <string name="palm_scan_complete">Palm scan complete — now scanning fingers</string>
+    <string name="fingers_complete">All 5 fingers captured!</string>
+</resources>
